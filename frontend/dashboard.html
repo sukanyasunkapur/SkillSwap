@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manage your SkillSwap learning journey, skills, connections and sessions.">
+    <title>SkillSwap | My Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Skill<span>Swap</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#explore">Explore Skills</a></li>
+                <li><a href="chat.html">Messages</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+            </ul>
+
+            <div id="dashboardUser">
+                Loading...
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="dashboard-page">
+
+        <!-- Welcome Section -->
+        <section class="dashboard-welcome">
+
+            <div class="welcome-text">
+                <p class="dashboard-label">YOUR PERSONAL LEARNING SPACE</p>
+
+                <h1 id="welcomeMessage">
+                    Welcome to SkillSwap!
+                </h1>
+
+                <p>
+                    Every skill you share and every connection you make
+                    brings you one step closer to growing.
+                </p>
+            </div>
+
+            <a href="index.html#explore" class="primary-btn">
+                Explore Skills →
+            </a>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="dashboard-stats">
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">📚</div>
+                <div>
+                    <h2 id="skillsCount">0</h2>
+                    <p>My Skills</p>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">🤝</div>
+                <div>
+                    <h2 id="connectionsCount">0</h2>
+                    <p>Connections</p>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">📅</div>
+                <div>
+                    <h2 id="sessionsCount">0</h2>
+                    <p>Upcoming Sessions</p>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="dashboard-icon">⭐</div>
+                <div>
+                    <h2 id="ratingCount">--</h2>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Profile -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+                <div>
+                    <p class="dashboard-label">YOUR ACCOUNT</p>
+                    <h2>My Profile</h2>
+                </div>
+
+                <a href="profile.html" class="dashboard-link">
+                    Edit Profile →
+                </a>
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-avatar">👤</div>
+
+                <div class="profile-details">
+                    <h3 id="profileName">Loading...</h3>
+                    <p id="profileEmail">Loading...</p>
+                    <span>SkillSwap Member</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+                <div>
+                    <p class="dashboard-label">YOUR LEARNING JOURNEY</p>
+                    <h2>My Skills</h2>
+                </div>
+
+                <a href="my-skills.html" class="dashboard-link">
+                    Manage Skills →
+                </a>
+            </div>
+
+            <div class="my-skills-container" id="mySkillsContainer">
+                <p>Loading your skills...</p>
+            </div>
+
+        </section>
+
+        <!-- Connections -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+                <div>
+                    <p class="dashboard-label">YOUR NETWORK</p>
+                    <h2>My Connections</h2>
+                </div>
+
+                <a href="chat.html" class="dashboard-link">
+                    Open Messages →
+                </a>
+            </div>
+
+            <div class="dashboard-connections" id="connectionsContainer">
+                <p>Loading connections...</p>
+            </div>
+
+        </section>
+
+        <!-- Learning Sessions -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+                <div>
+                    <p class="dashboard-label">PLAN YOUR PROGRESS</p>
+                    <h2>My Learning Sessions</h2>
+                    <p class="dashboard-subtitle">
+                        Organize your learning and teaching activities.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Schedule Session -->
+            <div class="schedule-session-section">
+
+                <div class="schedule-heading">
+                    <span class="schedule-icon">📅</span>
+
+                    <div>
+                        <h3>Schedule a Learning Session</h3>
+                        <p>Plan your next knowledge exchange.</p>
+                    </div>
+                </div>
+
+                <form id="sessionForm">
+
+                    <label for="connectionSelect">
+                        Select Learning Partner
+                    </label>
+
+                    <select id="connectionSelect" required>
+                        <option value="">Choose a connection</option>
+                    </select>
+
+                    <label for="sessionTitle">
+                        Session Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="sessionTitle"
+                        placeholder="Example: Java Basics"
+                        required
+                    >
+
+                    <label for="sessionDescription">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="sessionDescription"
+                        placeholder="What will you learn?"
+                    ></textarea>
+
+                    <label for="sessionDate">
+                        Date and Time
+                    </label>
+
+                    <input
+                        type="datetime-local"
+                        id="sessionDate"
+                        required
+                    >
+
+                    <label for="sessionDuration">
+                        Duration (minutes)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="sessionDuration"
+                        value="60"
+                        min="1"
+                        max="480"
+                        required
+                    >
+
+                    <button type="submit">
+                        Schedule Session →
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Upcoming Sessions -->
+            <div class="upcoming-sessions-section">
+
+                <h3 class="session-subheading">
+                    📅 Upcoming Sessions
+                </h3>
+
+                <div class="dashboard-sessions" id="sessionsContainer">
+                    <p>Loading upcoming sessions...</p>
+                </div>
+
+            </div>
+
+            <!-- Completed Sessions -->
+            <div class="completed-sessions-section">
+
+                <h3 class="session-subheading">
+                    ✅ Completed Sessions
+                </h3>
+
+                <div class="dashboard-sessions" id="completedSessionsContainer">
+                    <p>Completed sessions will appear here.</p>
+                </div>
+
+            </div>
+
+            <!-- Cancelled Sessions -->
+            <div class="cancelled-sessions-section">
+
+                <h3 class="session-subheading">
+                    ❌ Cancelled Sessions
+                </h3>
+
+                <div class="dashboard-sessions" id="cancelledSessionsContainer">
+                    <p>No cancelled sessions yet.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SkillSwap. Learn Together. Grow Together.</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

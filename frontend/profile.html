@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5146e5">
+
+    <title>My Profile | SkillSwap</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="account-profile-page">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Skill<span>Swap</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="my-skills.html">My Skills</a></li>
+                <li><a href="chat.html">Messages</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="profile-page account-profile-main">
+
+        <!-- Page Header -->
+        <section class="profile-page-header account-profile-header">
+            <div>
+                <span class="account-profile-eyebrow">ACCOUNT SETTINGS</span>
+                <h1>My Profile</h1>
+                <p>
+                    Manage your personal information, account security
+                    and learning reputation.
+                </p>
+            </div>
+
+            <div class="account-profile-decoration">
+                <span>✦</span>
+                Your SkillSwap Identity
+            </div>
+        </section>
+
+        <!-- Personal Information -->
+        <section class="profile-form-card account-section-card">
+
+            <div class="account-section-heading">
+                <div class="account-section-icon">♙</div>
+
+                <div>
+                    <h2>Personal Information</h2>
+                    <p>Keep your profile information up to date.</p>
+                </div>
+            </div>
+
+            <form id="profileForm">
+
+                <div class="account-form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" id="updateProfileBtn">
+                    Save Changes <span>→</span>
+                </button>
+
+                <p id="profileMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Change Password -->
+        <section class="profile-form-card account-section-card">
+
+            <div class="account-section-heading">
+                <div class="account-section-icon">♧</div>
+
+                <div>
+                    <h2>Account Security</h2>
+                    <p>Update your password to keep your account secure.</p>
+                </div>
+            </div>
+
+            <form id="passwordForm">
+
+                <div class="form-group">
+                    <label for="currentPassword">Current Password</label>
+
+                    <input
+                        type="password"
+                        id="currentPassword"
+                        placeholder="Enter current password"
+                        required
+                    >
+                </div>
+
+                <div class="account-form-grid">
+
+                    <div class="form-group">
+                        <label for="newPassword">New Password</label>
+
+                        <input
+                            type="password"
+                            id="newPassword"
+                            placeholder="Enter new password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm New Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm new password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" id="changePasswordBtn">
+                    Change Password <span>→</span>
+                </button>
+
+                <p id="passwordMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Reviews and Ratings -->
+        <section class="profile-form-card profile-reviews account-section-card">
+
+            <div class="account-section-heading">
+                <div class="account-section-icon">★</div>
+
+                <div>
+                    <h2>Reviews & Ratings</h2>
+                    <p>Discover what other learners say about you.</p>
+                </div>
+            </div>
+
+            <!-- Rating Summary -->
+            <div class="rating-summary account-rating-summary">
+
+                <div class="account-rating-number">
+                    <h2 id="profileAverageRating">--</h2>
+                    <span>★</span>
+                </div>
+
+                <p id="profileTotalReviews">
+                    No reviews yet
+                </p>
+
+            </div>
+
+            <!-- Individual Reviews -->
+            <div id="profileReviewsContainer" class="account-reviews-container">
+                <p>Loading reviews...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SkillSwap. Learn Together. Grow Together.</p>
+    </footer>
+
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

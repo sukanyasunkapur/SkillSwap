@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#5146e5">
+
+    <title>My Skills | SkillSwap</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="my-skills-page">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                Skill<span>Swap</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="chat.html">Messages</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="profile-page my-skills-main">
+
+        <!-- Page Header -->
+        <section class="profile-page-header my-skills-header">
+            <div class="my-skills-heading">
+                <span class="my-skills-eyebrow">YOUR LEARNING JOURNEY</span>
+                <h1>My Skills</h1>
+                <p>
+                    Share what you know, discover what you can learn,
+                    and grow together with the SkillSwap community.
+                </p>
+            </div>
+
+            <div class="skills-header-decoration">
+                <span>✦</span>
+                <span>Learn. Share. Grow.</span>
+            </div>
+        </section>
+
+        <!-- Add Skill Section -->
+        <section class="profile-form-card skills-management-card">
+
+            <div class="skills-section-heading">
+                <div>
+                    <span class="skills-card-label">SKILL MANAGEMENT</span>
+                    <h2>Add a New Skill</h2>
+                    <p>Introduce a skill to the SkillSwap community.</p>
+                </div>
+                <div class="skills-heading-icon">✧</div>
+            </div>
+
+            <!-- Create New Skill -->
+            <div class="skill-create-area">
+
+                <h3>Create Your Own Skill</h3>
+
+                <div class="form-group">
+                    <label for="newSkillName">Skill Name</label>
+                    <input
+                        type="text"
+                        id="newSkillName"
+                        placeholder="e.g. Python, React, Machine Learning"
+                        maxlength="100"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="newSkillCategory">Select Category</label>
+
+                    <select id="newSkillCategory">
+                        <option value="">Choose category</option>
+                        <option value="Programming">Programming</option>
+                        <option value="Design">Design</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Communication">Communication</option>
+                        <option value="Business">Business</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <button type="button" id="createSkillBtn">
+                    Create New Skill <span>＋</span>
+                </button>
+
+                <p id="createSkillMessage" aria-live="polite"></p>
+
+            </div>
+
+            <div class="skills-form-divider">
+                <span>OR</span>
+            </div>
+
+            <!-- Select Existing Skill -->
+            <form id="addSkillForm">
+
+                <h3>Add an Existing Skill</h3>
+
+                <div class="skills-form-grid">
+
+                    <div class="form-group">
+                        <label for="skillSelect">Choose Skill</label>
+
+                        <select id="skillSelect" required>
+                            <option value="">Select a skill</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skillType">Skill Type</label>
+
+                        <select id="skillType" required>
+                            <option value="">Select type</option>
+                            <option value="teach">I can teach</option>
+                            <option value="learn">I want to learn</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="addSkillBtn">
+                    Add Skill <span>→</span>
+                </button>
+
+                <p id="skillMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- My Added Skills -->
+        <section class="profile-form-card my-added-skills-card">
+
+            <div class="skills-section-heading">
+                <div>
+                    <span class="skills-card-label">YOUR COLLECTION</span>
+                    <h2>My Added Skills</h2>
+                    <p>Manage the skills you teach and want to learn.</p>
+                </div>
+
+                <div class="skills-heading-icon">✦</div>
+            </div>
+
+            <div id="mySkillsList">
+                Loading your skills...
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SkillSwap. Learn Together. Grow Together.</p>
+    </footer>
+
+    <script src="js/my-skills.js"></script>
+
+</body>
+</html>
